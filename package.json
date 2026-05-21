@@ -1,0 +1,25 @@
+{
+  "name": "yt-shorts-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "discover": "tsx scripts/discover.ts",
+    "process": "tsx scripts/process.ts",
+    "add": "tsx scripts/add.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "@elevenlabs/elevenlabs-js": "^2.46.0",
+    "agent-browser": "^0.27.0",
+    "apify-client": "^2.10.0",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0",
+    "undici": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.2"
+  }
+}

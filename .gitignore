@@ -1,0 +1,7 @@
+node_modules
+.env
+inputs
+outputs
+queue/history.jsonl
+queue/today.md
+.DS_Store
